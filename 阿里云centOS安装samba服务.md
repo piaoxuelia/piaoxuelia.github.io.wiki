@@ -17,7 +17,9 @@ testparm
 
 ## 2.将用户加入samba组
 如果使用当前用户访问samba ，如 lyy
+
 则需要将此用户加入到samba服务中：
+
 smbpasswd -a lyy
 
 此时需要设置密码，此密码用于客户端连接
@@ -26,10 +28,13 @@ smbpasswd -a lyy
 
 ## 3.修改配置文件
 然后打开配置文件，将共享文件夹配置加入
+
 /etc/samba/smb.conf
+
 如果没有此文件，从当前目录中的示例中拷贝一份
 
 打开文件
+
 vi /etc/samba/smb.conf，将share对path改为对应的共享路径
 
 [global]

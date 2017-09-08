@@ -1,7 +1,7 @@
 ## 1.安装
 sudo yum -y install samba samba-client samba-common
 
-之后：
+之后会看到以下的安装：
 
 已安装:
   samba.x86_64 0:4.4.4-14.el7_3               samba-client.x86_64 0:4.4.4-14.el7_3               samba-common.noarch 0:4.4.4-14.el7_3

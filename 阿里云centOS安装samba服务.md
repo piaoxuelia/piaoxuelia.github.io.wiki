@@ -35,9 +35,10 @@ smbpasswd -a lyy
 
 打开文件
 
-vi /etc/samba/smb.conf，将share对path改为对应的共享路径
+vi /etc/samba/smb.conf，将share的path改为对应的共享路径
 
 [global]
+
     netbios name = ZZSRV2
 
     server string = Samba Server
@@ -51,6 +52,7 @@ vi /etc/samba/smb.conf，将share对path改为对应的共享路径
     idmap config * : backend = tdb
 
 [share]
+
     comment = share all
 
     path = /home/lyy/code

@@ -78,6 +78,9 @@ samba服务使用的端口是137和138，需要填写安全组规则，将端口
 
 https://ecs.console.aliyun.com/#/securityGroupDetail/region/cn-beijing/groupId/sg-2ze44kwflc3hpsvnm0tz/rule/intranetIngress
 
+samba相关服务的端口号参考：
+
+
 1）Port 137 (UDP) - NetBIOS 名字服务 ； nmbd
 
 2）Port 138 (UDP) - NetBIOS 数据报服务

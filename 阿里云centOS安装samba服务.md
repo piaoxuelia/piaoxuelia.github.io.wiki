@@ -49,7 +49,7 @@ vi /etc/samba/smb.conf，将share对path改为对应的共享路径
 ## 4.重启samba服务
 sudo service samba restart
 
-## 5.在客户端连接samba服务,、
+## 5.在客户端连接samba服务
 smb//10.20…(ip)
 此时若无意外可连接成功
 

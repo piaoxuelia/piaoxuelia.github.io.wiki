@@ -39,33 +39,51 @@ vi /etc/samba/smb.conf，将share对path改为对应的共享路径
 
 [global]
     netbios name = ZZSRV2
+
     server string = Samba Server
+
     workgroup = MYGROUP
+
     map to guest = Bad User
+
     security = USER
+
     idmap config * : backend = tdb
 
 [share]
     comment = share all
+
     path = /home/lyy/code
+
     guest ok = Yes
+
     read only = No
+
 
 ## 4.重启samba服务
 sudo service samba restart
 
 ## 5.在客户端连接samba服务
+
 smb//10.20…(ip)
+
 此时若无意外可连接成功
 
 ## 6.如果还有问题
 如果阿里云的账户此时还是不能访问，则是因为相应端口被禁用，
+
 samba服务使用的端口是137和138，需要填写安全组规则，将端口加入规则
+
 https://ecs.console.aliyun.com/#/securityGroupDetail/region/cn-beijing/groupId/sg-2ze44kwflc3hpsvnm0tz/rule/intranetIngress
 
 1）Port 137 (UDP) - NetBIOS 名字服务 ； nmbd
+
 2）Port 138 (UDP) - NetBIOS 数据报服务
+
 3）Port 139 (TCP) - 文件和打印共享 ； smbd （基于SMB(Server Message Block)协议，主要在局域网中使用，文件共享协议）
+
 4）Port 389 (TCP) - 用于 LDAP (Active Directory Mode)
+
 5）Port 445 (TCP) - NetBIOS服务在windos 2000及以后版本使用此端口, (Common Internet File System，CIFS，它是SMB协议扩展到Internet后，实现Internet文件共享)
+
 6）Port 901 (TCP) - 用于 SWAT，用于网页管理Samba

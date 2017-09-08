@@ -67,7 +67,7 @@ sudo service samba restart
 
 ## 5.在客户端连接samba服务
 
-smb//10.20…(ip)
+smb//阿里云账号外网ip
 
 此时若无意外可连接成功
 

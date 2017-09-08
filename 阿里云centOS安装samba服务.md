@@ -74,7 +74,7 @@ smb//10.20…(ip)
 ## 6.如果还有问题
 如果阿里云的账户此时还是不能访问，则是因为相应端口被禁用，
 
-samba服务使用的端口是137和138，需要填写安全组规则，将端口加入规则
+samba服务使用的端口是可能是之下的几个，需要填写安全组规则，将端口加入规则
 
 https://ecs.console.aliyun.com/#/securityGroupDetail/region/cn-beijing/groupId/sg-2ze44kwflc3hpsvnm0tz/rule/intranetIngress
 
